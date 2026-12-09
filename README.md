@@ -6,4 +6,4 @@
 
 | Outros projetos |
 | ------------- |
-| [Projeto de acompanhamento de crianças que realizaram o teste de orelinha](https://github.com/ppsus-mpa)  |
+| [Projeto de acompanhamento do teste de orelhinha](https://github.com/ppsus-mpa)  |
